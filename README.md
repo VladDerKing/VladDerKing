@@ -42,7 +42,7 @@ Adaptive nutrition coach. Adjusts calorie and macro targets to your real progres
 </td>
 <td width="50%" valign="top">
 
-### 🎮 RobloxKeeper
+### 🎮 [RobloxKeeper](https://github.com/VladDerKing/RobloxKeeper)
 <sub>C# · Windows</sub>
 
 Anti-AFK and multi-instance manager shipped as **one dependency-free `.exe`**. Works with no code injection and no memory access.
